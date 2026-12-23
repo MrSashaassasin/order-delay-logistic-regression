@@ -36,11 +36,3 @@ order-delay-logistic-regression/
 ├── order_delay_logreg.ipynb
 └── README.md
 ```
-
----
-
-## Автор
-
-| Имя | GitHub | Почта |
-| :--- | :--- | :--- |
-| **Малахов Александр Александрович** | [@MrSashaassasin](https://github.com/MrSashaassasin) | mrsashaassasin9@gmail.com |
